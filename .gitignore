@@ -1,0 +1,18 @@
+# Dataset (large files, keep local only)
+bdi-hackathon-2026-sampled-dataset/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Streamlit
+.streamlit/
+
+# Env (keep .env.example, ignore actual secrets)
+.env
+*.env.local
+
+# OS
+.DS_Store
